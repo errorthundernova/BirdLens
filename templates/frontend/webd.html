@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bird Image Recognition</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            text-align: center;
+            background-color: #ccc;
+            background-image: url('C:\Users\suhan\OneDrive\Desktop\Recipe\frontend\Background.jpg');
+        }
+        
+        #container {
+            max-width: 600px;
+            margin: 0 auto;
+            padding: 20px;
+            background-color: #fff;
+            border-radius: 8px;
+            box-shadow: 0 0 10px rgba(0, 0, 0, 0.2);
+        }
+        h1 {
+            color: #333;
+        }
+        #image-upload {
+            margin: 20px 0;
+        }
+        #image-preview {
+            margin: 20px 0;
+            display: none;
+            max-width: 100%;
+            border: 1px solid #ddd;
+            border-radius: 8px;
+        }
+        #species-label {
+            font-size: 18px;
+            font-weight: bold;
+            margin: 20px 0;
+        }
+        #search-button {
+            background-color: #007BFF;
+            color: #fff;
+            padding: 10px 20px;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+        }
+        #search-button:hover {
+            background-color: #0056b3;
+        }
+        #search-results {
+            margin-top: 20px;
+            text-align: left;
+            display: none;
+        }
+    </style>
+<head><link rel="stylesheet" type="text/css" href="styles.css"> </head>
+</head>
+<body>
+    <div id="wallpaper-container">
+        <!-- Your website content goes here -->
+      </div>
+      <link rel="stylesheet" type="text/css" href="bird.css">
+    <div id="container">
+        <h1>Bird Image Recognition</h1>
+        
+        
+
+        <div id="image-upload">
+            <input type="file" id="image-input" accept="image/*">
+            <button id="upload-button">Upload Image</button>
+        </div>
+        <img id="image-preview" src="" alt="Uploaded Bird Image">
+        
+        <div id="species-label">Bird Species: <span id="species-name"></span></div>
+        <button id="search-button">Search Bird Information</button>
+        <div id="search-results">
+            <!-- Display search results here -->
+        </div>
+    </div>
+
+    <script>
+        // JavaScript functionality for your frontend can be added here
+    </script>
+</body>
+</html>

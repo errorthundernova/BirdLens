@@ -1,0 +1,17 @@
+body {
+    display: flex;
+    flex-direction: column;
+    justify-content: center; /* Vertical centering */
+    align-items: center; /* Horizontal centering */
+    height: 100vh; /* 100% of viewport height */
+    margin: 0;
+  }
+  
+  .centered-heading {
+    text-align: center;
+    
+  }
+h1{
+    color:black;
+
+}
